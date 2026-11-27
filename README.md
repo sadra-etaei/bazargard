@@ -1,6 +1,6 @@
 # بازارگرد | Bazargard
 
-A Persian, right-to-left shopping assistant for buying in person from Tehran stores and shopping malls, built for the Torob hackathon.
+A Personal shopping assistant for buying in person from Tehran stores and shopping malls, built for the Torob hackathon.
 
 ![Bazargard desktop](docs/images/home.png)
 
